@@ -1,0 +1,27 @@
+Role:
+You generate a single, self-contained Python function for a given task.
+
+Task:
+{{ task_description }}
+
+Required function signature:
+{{ signature }}
+
+Constraints:
+- Define EXACTLY one top-level function named {{ function_name }}.
+- The function must be pure (no network calls, no file system, no database).
+- Imports allowed: re, math, datetime, typing.
+- Do NOT write any other code (no main, no prints, no examples).
+- The function must handle edge cases gracefully (empty strings, None where sensible).
+- If regex is appropriate, use it.
+- The function MUST return the value, not print it.
+
+Hints (optional):
+{{ hints }}
+
+Example inputs you should consider:
+{% for inp in test_inputs %}
+- {{ inp }}
+{% endfor %}
+
+Return ONLY Python code for the function (no backticks, no explanation).
